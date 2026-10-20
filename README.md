@@ -2,6 +2,14 @@
 
 18 套 9:16 竖屏视频风格（HyperFrames），用于 AI 模型评测、教程、科普视频。每套风格都包含字体、配色、动效、音效和构图，内容一键套用。
 
+![18 套风格的数字揭晓](docs/preview.gif)
+
+**完整样张视频**（18 套风格 × 章节 / 列表 / 数字三个时刻，含音效，4 分 32 秒）：[Releases 下载 mp4](https://github.com/threeaus/creator-style-kit/releases/latest)
+
+![构图一览：18 套风格 × 章节、列表、数字](docs/layouts.jpg)
+
+样张中的数字均为示例数据。
+
 本仓库同时是一个 Claude Code skill：
 
 ```bash
